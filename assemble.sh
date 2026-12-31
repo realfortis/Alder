@@ -14,7 +14,7 @@ cp TRADEMARKS.md "$res/"
 cp LICENSE "$res/LICENSE"
 cp Sources/RecorderGIFCodec/vendor/cgif/LICENSE "$res/cgif-LICENSE.txt"
 cp build/{AppIcon.icns,BrandMark.png,MenuBarIcon*.png} Resources/agent-prices.json "$res/"
-cp -R Resources/{*.lproj,FinderNewFileTemplates,Gifs} "$res/"
+cp -R Resources/{*.lproj,FinderNewFileTemplates,Images,Gifs} "$res/"
 if [[ -f build/libVorssaintNowPlaying.dylib ]]; then
     cp Resources/now-playing.pl "$res/"
     cp build/libVorssaintNowPlaying.dylib "$bundle/Frameworks/"
